@@ -112,7 +112,7 @@ RUN curl -fsSL https://download.docker.com/linux/ubuntu/gpg | gpg --dearmor -o /
     apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 
 # Build AFL++ from source with AFL_PERSISTENT_RECORD support
-RUN git clone --depth=1 --branch v4.34c https://github.com/AFLplusplus/AFLplusplus.git /opt/AFLplusplus && \
+RUN git clone --depth=1 --branch v5.00c https://github.com/AFLplusplus/AFLplusplus.git /opt/AFLplusplus && \
     cd /opt/AFLplusplus && \
     sed -i 's|// #define AFL_PERSISTENT_RECORD|#define AFL_PERSISTENT_RECORD|' include/config.h && \
     make distrib && \
