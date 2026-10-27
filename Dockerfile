@@ -162,7 +162,7 @@ RUN mkdir -p /etc/docker && \
 USER builder
 RUN curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y && \
     . "$HOME/.cargo/env" && \
-    cargo install fd-find eza ripgrep bat
+    cargo install --locked fd-find eza ripgrep bat
 
 RUN python3.10 -m venv /home/builder/.venv && \
     /home/builder/.venv/bin/pip install --upgrade pip setuptools wheel
