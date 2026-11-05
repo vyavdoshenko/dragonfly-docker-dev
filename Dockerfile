@@ -86,7 +86,7 @@ RUN apt -y install \
 
 RUN curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
 RUN apt-get install -y nodejs
-RUN corepack enable && corepack prepare yarn@stable --activate
+RUN npm install -g corepack && corepack enable && corepack prepare yarn@stable --activate
 
 RUN apt-get install -y tk-dev && \
     ARCH=$(uname -m) && \
