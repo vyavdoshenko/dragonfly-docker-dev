@@ -63,6 +63,4 @@ function colorize() {
     fi
 }
 
-sudo chmod 0666 /var/run/docker.sock
-
 export CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1
